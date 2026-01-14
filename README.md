@@ -27,8 +27,8 @@ This project demonstrates how to implement efficient file upload and download fu
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/yousefabohend/chunckfiles_backend.git
-cd chunckfiles_backend
+git clone https://github.com/yousefabohend/chnukfiles_backend.git
+cd chnukfiles_backend
 ```
 
 ### Build the Project
